@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="mekaimmunity"
+version="1.0.0"
+displayName="Meka 净化增强"
+logoFile="assets/mekaimmunity/icon.png"
+credits=""
+authors="yhuhh"
+description='''让通用机械的吸入净化单元直接完全免疫效果，而不是加速消失。
+使用方法：
+1. 穿戴 Meka 头盔
+2. 按 M 键打开模块配置
+3. 安装“吸入净化单元”
+4. 点击配置按钮，勾选“移除负面效果”等
+5. 效果即刻生效'''
+
+[[dependencies.mekaimmunity]]
+modId="forge"
+mandatory=true
+versionRange="[40,50)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekaimmunity]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mekaimmunity]]
+modId="mekanism"
+mandatory=true
+versionRange="[10.4,)"
+ordering="AFTER"
+side="BOTH"
