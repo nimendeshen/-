@@ -1,8 +1,0 @@
-{
-  "mod.mekaimmunity.name": "Meka 净化增强",
-  "mod.mekaimmunity.description": "让通用机械的吸入净化单元直接完全免疫效果，而不是加速消失。",
-  "mekaimmunity.message.blocked": "§a吸入净化单元已阻止负面效果！",
-  "mekaimmunity.message.config.negative": "§a已启用：负面效果免疫",
-  "mekaimmunity.message.config.neutral": "§a已启用：中性效果免疫",
-  "mekaimmunity.message.config.positive": "§a已启用：增益效果免疫"
-}

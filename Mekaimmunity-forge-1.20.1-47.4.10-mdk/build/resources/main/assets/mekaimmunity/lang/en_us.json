@@ -1,8 +1,0 @@
-{
-  "mod.mekaimmunity.name": "Meka Purify Plus",
-  "mod.mekaimmunity.description": "Makes Mekanism Inhalation Purification Unit completely block effects instead of speeding up removal.",
-  "mekaimmunity.message.blocked": "§aInhalation Purification Unit blocked the effect!",
-  "mekaimmunity.message.config.negative": "§aEnabled: Harmful effect immunity",
-  "mekaimmunity.message.config.neutral": "§aEnabled: Neutral effect immunity",
-  "mekaimmunity.message.config.positive": "§aEnabled: Beneficial effect immunity"
-}
